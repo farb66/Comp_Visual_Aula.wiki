@@ -1,0 +1,3 @@
+Na minha concepção pré pesquisa, Computação Visual é a area da Ciência da Computação que visa a transformação de dados, funções e algoritmos em imagens compreensíveis para o consumo humano, como por exemplo, a partir de uma lista [a, b, c], identificar coeficientes para uma função de segundo grau, e dizer aonde, em uma matriz de pixéis, segundo aquela equação, deve-se colorir os pixéis para formar uma parabola. 
+
+Abordaria-se então, algoritmos não só para a identificação de pontos que pertencem a uma dada função, mas métodos de checagem, métodos de renderia múltiplas funções simultaneamente, e assim por diante.
