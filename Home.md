@@ -1,0 +1,1 @@
+Esta Wiki é para as lições e pesquisas para a aula de Computação Visual do sétimo semestre de Ciência da Computação
